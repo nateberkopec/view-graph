@@ -3,7 +3,7 @@
 Gem::Specification.new do |spec|
   spec.name = "view_graph"
   spec.version = "0.1.0"
-  spec.authors = ["RubyGems.org contributors"]
+  spec.authors = ["Nate Berkopec"]
   spec.summary = "Eager, dependency-aware data fetching for Rails views"
   spec.license = "MIT"
   spec.metadata["rubygems_mfa_required"] = "true"
