@@ -42,3 +42,6 @@ class Minitest::Test
     error
   end
 end
+
+# Loading the schema leases a connection to this thread, which would make every plan run inline.
+ActiveRecord::Base.connection_pool.release_connection
